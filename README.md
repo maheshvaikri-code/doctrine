@@ -3,7 +3,7 @@
 </h1>
 
 <h1 align="center">A gated engineering operating layer for AI coding agents for Enterprise/Startup/SoloBuilder Profiles.</h1>
-<h1 align="center"> (Developer Preview)</h1>
+<h1 align="center"> -- Developer Preview -- </h1>
 
 <p align="center">
   <a href="https://github.com/maheshvaikri-code/doctrine/actions/workflows/doctrine.yml"><img src="https://github.com/maheshvaikri-code/doctrine/actions/workflows/doctrine.yml/badge.svg" alt="doctrine CI"></a>

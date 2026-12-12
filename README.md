@@ -186,7 +186,7 @@ rather than a copied fork that would silently go stale. Credit where it is due:
 |---|---|---|
 | [**MAPLE**](https://github.com/maheshvaikri-code/maple-oss) | Multi-agent runtime: typed messages, `Result<T,E>`, and **broker-enforced** separation of duties — a verifier physically cannot route to a builder. | AGPL-3.0 |
 | [**floci**](https://github.com/floci-io/floci) | Local cloud emulation that the `cloud-*` skills and the FDE prototype pipeline build on — local-first, so real cloud spend stays a §5 decision. | MIT |
-| [**CodeMonk**](https://github.com/aroora-ai-labs/codemonk) | The metrology subsystem: change metrics, token metering, and a graded scorecard for agent coding. | MIT |
+
 
 **All three are optional.** Doctrine's gates never depend on them, and it neither
 installs nor imports any of them — that is what keeps it installable into any
